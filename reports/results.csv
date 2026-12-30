@@ -1,0 +1,19 @@
+features,model,split,accuracy,precision,recall,fail_f1,macro_f1
+"without G1,G2",Majority class,train,0.846,0.0,0.0,0.0,0.458
+"without G1,G2",Majority class,val,0.845,0.0,0.0,0.0,0.458
+"without G1,G2",Majority class,test,0.847,0.0,0.0,0.0,0.459
+"without G1,G2",Logistic Regression,train,0.815,0.448,0.857,0.588,0.734
+"without G1,G2",Logistic Regression,val,0.794,0.4,0.667,0.5,0.685
+"without G1,G2",Logistic Regression,test,0.714,0.24,0.4,0.3,0.56
+"without G1,G2",Random Forest,train,0.852,0.513,0.829,0.634,0.771
+"without G1,G2",Random Forest,val,0.804,0.423,0.733,0.537,0.706
+"without G1,G2",Random Forest,test,0.827,0.455,0.667,0.541,0.717
+"with G1,G2",Majority class,train,0.846,0.0,0.0,0.0,0.458
+"with G1,G2",Majority class,val,0.845,0.0,0.0,0.0,0.458
+"with G1,G2",Majority class,test,0.847,0.0,0.0,0.0,0.459
+"with G1,G2",Logistic Regression,train,0.943,0.729,1.0,0.843,0.904
+"with G1,G2",Logistic Regression,val,0.938,0.714,1.0,0.833,0.898
+"with G1,G2",Logistic Regression,test,0.878,0.571,0.8,0.667,0.796
+"with G1,G2",Random Forest,train,0.958,0.787,1.0,0.881,0.928
+"with G1,G2",Random Forest,val,0.897,0.609,0.933,0.737,0.836
+"with G1,G2",Random Forest,test,0.878,0.565,0.867,0.684,0.804

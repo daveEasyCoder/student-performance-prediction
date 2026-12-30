@@ -1,0 +1,196 @@
+{
+ "without G1,G2": {
+  "best": {
+   "model__max_depth": 3,
+   "model__min_samples_leaf": 5,
+   "model__n_estimators": 400
+  },
+  "cv": 0.72283796663107,
+  "sizes": [
+   454,
+   97,
+   98
+  ],
+  "fails": [
+   70,
+   15,
+   15
+  ],
+  "cm": {
+   "Majority class": [
+    [
+     83,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "Logistic Regression": [
+    [
+     64,
+     19
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "Random Forest": [
+    [
+     71,
+     12
+    ],
+    [
+     5,
+     10
+    ]
+   ]
+  }
+ },
+ "importance": {
+  "num__failures": 0.191,
+  "cat__school_MS": 0.164,
+  "cat__higher_yes": 0.07,
+  "num__studytime": 0.064,
+  "num__Fedu": 0.058,
+  "num__freetime": 0.041,
+  "num__goout": 0.037,
+  "num__famrel": 0.035
+ },
+ "errors": {
+  "missed": {
+   "n": 5,
+   "failures": 0.2,
+   "absences": 5.6,
+   "studytime": 1.8
+  },
+  "caught": {
+   "n": 10,
+   "failures": 0.5,
+   "absences": 5.7,
+   "studytime": 1.6
+  }
+ },
+ "with G1,G2": {
+  "best": {
+   "model__max_depth": 8,
+   "model__min_samples_leaf": 5,
+   "model__n_estimators": 400
+  },
+  "cv": 0.8581965730181084,
+  "sizes": [
+   454,
+   97,
+   98
+  ],
+  "fails": [
+   70,
+   15,
+   15
+  ],
+  "cm": {
+   "Majority class": [
+    [
+     83,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "Logistic Regression": [
+    [
+     74,
+     9
+    ],
+    [
+     3,
+     12
+    ]
+   ],
+   "Random Forest": [
+    [
+     73,
+     10
+    ],
+    [
+     2,
+     13
+    ]
+   ]
+  }
+ },
+ "eda": {
+  "rows": 649,
+  "cols": 33,
+  "fail": 100,
+  "missing": 0,
+  "duplicates": 0,
+  "numeric": 16,
+  "corr": {
+   "G2": 0.92,
+   "G1": 0.83,
+   "failures": -0.39,
+   "studytime": 0.25,
+   "Medu": 0.24,
+   "Fedu": 0.21,
+   "Dalc": -0.2,
+   "Walc": -0.18
+  },
+  "describe": {
+   "age": {
+    "count": 649.0,
+    "mean": 16.74,
+    "std": 1.22,
+    "min": 15.0,
+    "25%": 16.0,
+    "50%": 17.0,
+    "75%": 18.0,
+    "max": 22.0
+   },
+   "absences": {
+    "count": 649.0,
+    "mean": 3.66,
+    "std": 4.64,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 2.0,
+    "75%": 6.0,
+    "max": 32.0
+   },
+   "studytime": {
+    "count": 649.0,
+    "mean": 1.93,
+    "std": 0.83,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 2.0,
+    "75%": 2.0,
+    "max": 4.0
+   },
+   "failures": {
+    "count": 649.0,
+    "mean": 0.22,
+    "std": 0.59,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 0.0,
+    "max": 3.0
+   },
+   "G3": {
+    "count": 649.0,
+    "mean": 11.91,
+    "std": 3.23,
+    "min": 0.0,
+    "25%": 10.0,
+    "50%": 12.0,
+    "75%": 14.0,
+    "max": 19.0
+   }
+  }
+ }
+}
